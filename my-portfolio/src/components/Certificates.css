@@ -1,0 +1,32 @@
+.certificates{
+    min-height:100vh;
+    padding:80px 8%;
+    color:white;
+}
+
+.certificates h2{
+    text-align:center;
+    font-size:55px;
+    color:#3B82F6;
+    margin-bottom:60px;
+}
+
+.certificate-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.certificate-card{
+    background:#1b2338;
+    padding:35px;
+    border-radius:15px;
+    text-align:center;
+    transition:all 0.3s ease;
+    cursor:pointer;
+}
+
+.certificate-card:hover{
+    transform:translateY(-8px) scale(1.02);
+    box-shadow:0 0 25px rgba(59,130,246,0.6);
+}

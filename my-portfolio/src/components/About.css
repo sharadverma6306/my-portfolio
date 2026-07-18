@@ -1,0 +1,41 @@
+.about{
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+    padding:60px;
+}
+
+.about h2{
+
+    font-size:55px;
+
+    margin-bottom:35px;
+
+    color:#3B82F6;
+}
+
+.about p{
+
+    width:900px;
+
+    max-width:90%;
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    color:#d1d5db;
+
+    margin-bottom:25px;
+}
